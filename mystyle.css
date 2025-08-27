@@ -1,0 +1,43 @@
+body {
+    background-color: rgb(21, 6, 5);
+    margin-left: 300px;
+}
+h1 {
+    display: inline;
+    color:white;
+}
+h3 {
+    display: inline;
+    float: top;
+    color: white
+    
+}
+
+.large {
+    font-size: 45px;
+    color: green;
+}
+
+h2 {
+    color: white;
+}
+
+h6 {
+    color: darkgrey
+}
+
+.rightside {
+    float: right;
+    margin-top: -270px;
+    margin-right: 300px;
+}
+p {
+    display: inline;
+    color: green;
+    text-decoration: underline;
+    
+}
+
+h4{
+    color: darkgrey;
+}
